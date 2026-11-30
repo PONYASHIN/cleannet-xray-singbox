@@ -387,7 +387,6 @@ payload:
   - DOMAIN-SUFFIX,lpu.samsungelectronics.com
   - DOMAIN-SUFFIX,lrd-tv-lp-carousel-live.ar.indazn.com
   - DOMAIN-SUFFIX,lss.lgthinq.com
-  - DOMAIN-SUFFIX,m.media-amazon.com
   - DOMAIN-SUFFIX,mads-eu.amazon.com
   - DOMAIN-SUFFIX,mas-ext-eu.amazon.com
   - DOMAIN-SUFFIX,mcp.tvinteractive.tv
@@ -581,7 +580,6 @@ payload:
   - DOMAIN-SUFFIX,tv.wiselg.com
   - DOMAIN-SUFFIX,tvinteractive.tv
   - DOMAIN-SUFFIX,tvmeta-dynamic.tvinteractive.tv
-  - DOMAIN-SUFFIX,tvmodules-vidaa.vidaahub.com
   - DOMAIN-SUFFIX,tvpnlinupepgpeu.samsungcloud.tv
   - DOMAIN-SUFFIX,tvpnlogopeu.samsungcloud.tv
   - DOMAIN-SUFFIX,tvsideviewandroidv2-cfgdst-ore-pro.bda.ndmdhs.com
