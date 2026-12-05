@@ -79854,7 +79854,6 @@ payload:
   - DOMAIN-SUFFIX,ads.rnmd.net
   - DOMAIN-SUFFIX,ads.roanoke.com
   - DOMAIN-SUFFIX,ads.roar.com
-  - DOMAIN-SUFFIX,ads.roblox.com
   - DOMAIN-SUFFIX,ads.rocketadv.com
   - DOMAIN-SUFFIX,ads.rockyou.com
   - DOMAIN-SUFFIX,ads.rohea.com
@@ -399360,7 +399359,6 @@ payload:
   - DOMAIN-SUFFIX,metrics.richmondamerican.com
   - DOMAIN-SUFFIX,metrics.roadandtrack.com
   - DOMAIN-SUFFIX,metrics.robinhood.org
-  - DOMAIN-SUFFIX,metrics.roblox.com
   - DOMAIN-SUFFIX,metrics.roche-applied-science.com
   - DOMAIN-SUFFIX,metrics.roche.de
   - DOMAIN-SUFFIX,metrics.rolex.com
@@ -515297,7 +515295,6 @@ payload:
   - DOMAIN-SUFFIX,roblox-competitions.000webhostapp.com
   - DOMAIN-SUFFIX,roblox-usa.com
   - DOMAIN-SUFFIX,roblox-users.com.000webhostapp.com
-  - DOMAIN-SUFFIX,roblox.com
   - DOMAIN-SUFFIX,roblox.ly
   - DOMAIN-SUFFIX,roblox.sp.backtrace.io
   - DOMAIN-SUFFIX,robloxaccsecuritydepartment.000webhostapp.com
