@@ -20653,7 +20653,6 @@ payload:
   - DOMAIN-SUFFIX,log.optimizely.com
   - DOMAIN-SUFFIX,log.outbrain.com
   - DOMAIN-SUFFIX,log.paulbetts.org
-  - DOMAIN-SUFFIX,log.pinterest.com
   - DOMAIN-SUFFIX,log.streamagent.sensic.net
   - DOMAIN-SUFFIX,log.suchen.de
   - DOMAIN-SUFFIX,log.superweb.ws

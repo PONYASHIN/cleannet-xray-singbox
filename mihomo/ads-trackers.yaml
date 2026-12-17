@@ -77168,7 +77168,6 @@ payload:
   - DOMAIN-SUFFIX,ads-delivery.gunosy.com
   - DOMAIN-SUFFIX,ads-deltatv-x64zcsqq.netdna-ssl.com
   - DOMAIN-SUFFIX,ads-demo.adhese.com
-  - DOMAIN-SUFFIX,ads-dev.pinterest.com
   - DOMAIN-SUFFIX,ads-dev.youporn.com
   - DOMAIN-SUFFIX,ads-development.clrstm.com
   - DOMAIN-SUFFIX,ads-digitalaudience.adhese.com
@@ -79473,7 +79472,6 @@ payload:
   - DOMAIN-SUFFIX,ads.pimdesign.org
   - DOMAIN-SUFFIX,ads.pinbusinessnetwork.com
   - DOMAIN-SUFFIX,ads.pinger.com
-  - DOMAIN-SUFFIX,ads.pinterest.com
   - DOMAIN-SUFFIX,ads.pipaffiliates.com
   - DOMAIN-SUFFIX,ads.piramit.net
   - DOMAIN-SUFFIX,ads.pirateden.com
@@ -99782,7 +99780,6 @@ payload:
   - DOMAIN-SUFFIX,analytics.piksel.com
   - DOMAIN-SUFFIX,analytics.pimproll.com
   - DOMAIN-SUFFIX,analytics.pinpoll.com
-  - DOMAIN-SUFFIX,analytics.pinterest.com
   - DOMAIN-SUFFIX,analytics.pipeline.eu.cohesionapps.com
   - DOMAIN-SUFFIX,analytics.pishow.tv
   - DOMAIN-SUFFIX,analytics.pixeltricks.de
@@ -115285,7 +115282,6 @@ payload:
   - DOMAIN-SUFFIX,assets.percentmobile.com
   - DOMAIN-SUFFIX,assets.perf.pardot.com
   - DOMAIN-SUFFIX,assets.phone.instantcheckmate.com
-  - DOMAIN-SUFFIX,assets.pinterest.com
   - DOMAIN-SUFFIX,assets.piwik.pro
   - DOMAIN-SUFFIX,assets.pixlee.com
   - DOMAIN-SUFFIX,assets.placelocal.com
@@ -197542,7 +197538,6 @@ payload:
   - DOMAIN-SUFFIX,ct.lndata.com
   - DOMAIN-SUFFIX,ct.needlive.com
   - DOMAIN-SUFFIX,ct.niu.xunlei.com
-  - DOMAIN-SUFFIX,ct.pinterest.com
   - DOMAIN-SUFFIX,ct.poolerino.com
   - DOMAIN-SUFFIX,ct.popcash.net
   - DOMAIN-SUFFIX,ct.pubmatic.com
@@ -377407,7 +377402,6 @@ payload:
   - DOMAIN-SUFFIX,log.particlenews.com
   - DOMAIN-SUFFIX,log.paulbetts.org
   - DOMAIN-SUFFIX,log.pinion.gg
-  - DOMAIN-SUFFIX,log.pinterest.com
   - DOMAIN-SUFFIX,log.pladform.ru
   - DOMAIN-SUFFIX,log.plo.vn
   - DOMAIN-SUFFIX,log.popin.cc
@@ -479690,7 +479684,6 @@ payload:
   - DOMAIN-SUFFIX,pinterest.3lift.com
   - DOMAIN-SUFFIX,pinterest.adsymptotic.com
   - DOMAIN-SUFFIX,pinterest.adtz.com
-  - DOMAIN-SUFFIX,pinterest.com
   - DOMAIN-SUFFIX,pinterest.speedup-faucet.com
   - DOMAIN-SUFFIX,pinteret.com
   - DOMAIN-SUFFIX,pinterservices.com
@@ -525392,7 +525385,6 @@ payload:
   - DOMAIN-SUFFIX,s-m-g.org
   - DOMAIN-SUFFIX,s-manager.com
   - DOMAIN-SUFFIX,s-mania.com
-  - DOMAIN-SUFFIX,s-media-cache-ak0.pinimg.com
   - DOMAIN-SUFFIX,s-mz.sytes.net
   - DOMAIN-SUFFIX,s-new.tradingview.com
   - DOMAIN-SUFFIX,s-omniture.yell.com
@@ -525840,7 +525832,6 @@ payload:
   - DOMAIN-SUFFIX,s.perimeterx.net
   - DOMAIN-SUFFIX,s.perzonalization.com
   - DOMAIN-SUFFIX,s.phpwind.com
-  - DOMAIN-SUFFIX,s.pinimg.com
   - DOMAIN-SUFFIX,s.pixsrvcs.com
   - DOMAIN-SUFFIX,s.pjiptn.com
   - DOMAIN-SUFFIX,s.pkthop.com
@@ -609153,7 +609144,6 @@ payload:
   - DOMAIN-SUFFIX,trk.openrtb.tidaltv.com
   - DOMAIN-SUFFIX,trk.performanceplay.co.kr
   - DOMAIN-SUFFIX,trk.performit.xyz
-  - DOMAIN-SUFFIX,trk.pinterest.com
   - DOMAIN-SUFFIX,trk.pixeltracksys.io
   - DOMAIN-SUFFIX,trk.plus
   - DOMAIN-SUFFIX,trk.prod.ap-northeast-1.vidible.tv
@@ -609211,7 +609201,6 @@ payload:
   - DOMAIN-SUFFIX,trk132.benchurl.com
   - DOMAIN-SUFFIX,trk14.logger.co.kr
   - DOMAIN-SUFFIX,trk2.klclick.com
-  - DOMAIN-SUFFIX,trk2.pinterest.com
   - DOMAIN-SUFFIX,trk2.us-east-1.resources.vdopia.com
   - DOMAIN-SUFFIX,trk2.vdopia.com
   - DOMAIN-SUFFIX,trk2it4.com
@@ -659378,7 +659367,6 @@ payload:
   - DOMAIN-SUFFIX,widgets.mywai.de
   - DOMAIN-SUFFIX,widgets.opinary.com
   - DOMAIN-SUFFIX,widgets.outbrain.com
-  - DOMAIN-SUFFIX,widgets.pinterest.com
   - DOMAIN-SUFFIX,widgets.planeta.ru
   - DOMAIN-SUFFIX,widgets.print2webcorp.com
   - DOMAIN-SUFFIX,widgets.prisjakt.nu
